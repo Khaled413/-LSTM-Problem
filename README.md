@@ -3,7 +3,6 @@
 A step-by-step manual implementation of an LSTM (Long Short-Term Memory) network in pure Python — no deep learning frameworks required.
 
 Built as part of a university assignment to demonstrate understanding of LSTM internals through a numerical walkthrough.
-![LSTM Diagram](lstm_diagram.png)
 ---
 
 ## 📌 Overview
